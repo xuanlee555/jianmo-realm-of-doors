@@ -11,3 +11,11 @@
 ## 归档范围
 
 正片合成需先重建写实精修版的 5 秒开场。不含视频、渲染帧序列、日志、虚拟环境、已安装的包和可再生缓存。
+
+## 许可与素材
+
+[MIT 许可](LICENSE)适用于本项目的原创代码。分发代码时请保留版权和许可全文。
+
+场景由建模脚本创建。`工程/storm.cpp` 和 `正片/工程/strata.cpp` 生成云层，`雷雨版/工程/storm_sound.cpp` 与正片混音脚本生成声音。工程、打包的云图和独立音轨未另授 MIT 许可。未附原构图参考图。各版说明中的样片链接仅记录制作时的相对路径。
+
+`vendor/blender/` 中的辅助脚本来自 [Scenario Blender](https://github.com/scenario-labs/skills/tree/main/skills/dcc/blender)，© 2026 Scenario Inc.，随附[原始 MIT 许可](vendor/blender/LICENSE)。
